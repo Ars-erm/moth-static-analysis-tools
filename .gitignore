@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+
+# Исследуемые и извлечённые бинарные файлы в репозиторий не добавляются.
+*.exe
+*.bin
+*.raw
+*.pyc
+02_extracted/
+01_work/
+output/
