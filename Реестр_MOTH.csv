@@ -1,0 +1,106 @@
+﻿ID;Профиль;Категория;Значение;Кодировка;Координата значения в PYZ-00.pyz/lab_data;retired;Использование
+MOTH-001;1;ipv4;198.51.100.12;UTF-8 после _s;_pool[18];True;"_f11 → рабочий профиль. IP каталога; проверка диапазона в _f11"
+MOTH-002;1;domain;moth-edge-001.example.net;UTF-8 после _s;_pool[21];False;_f11 → рабочий профиль. Домен для проверки URL в _f12
+MOTH-003;1;uri;/api/v3/telemetry/moth/002;UTF-8 после _s;_pool[24];False;_f11 → рабочий профиль. Путь для проверки URL в _f12
+MOTH-004;1;build_path;/opt/ci/runner-5/workspace/moth/module_003;UTF-8 после _s;_pool[27];False;_f11 → рабочий профиль. Строка среды сборки
+MOTH-005;1;module;nbx_moth_codec_004;UTF-8 после _s;_pool[30];False;_f11 → рабочий профиль. Идентификатор модуля, _f13 и _f1a
+MOTH-006;1;temp_file;moth_cache_0005.dat;UTF-8 после _s;_pool[33];False;_f11 → рабочий профиль. Имя временного файла, _f19
+MOTH-007;1;log_line;[MOTH] Błąd konfiguracji: code=0006;UTF-8 после _s;_pool[36];False;_f11 → рабочий профиль. Диагностическая строка каталога
+MOTH-008;1;campaign;OP-NBX-2027-007;UTF-8 после _s;_pool[39];True;"_f11 → рабочий профиль. Метка кампании профиля; разрешённая кампания задаётся отдельно"
+MOTH-009;1;version;3.0.8-rc0;UTF-8 после _s;_pool[42];False;_f11 → рабочий профиль. Параметр версии, _f13
+MOTH-010;1;metadata;"BuildLab=MOTH; runner=ci-4; trace=0009";UTF-8 после _s;_pool[45];False;_f11 → рабочий профиль. Метаданные в заголовке _f14 и журнале _f18
+MOTH-011;1;mutex_label;Global\NBX_MOTH_010;UTF-8 после _s;_pool[48];False;_f11 → рабочий профиль. Строковая метка сеанса, _f18
+MOTH-012;1;config_key;network.profile.moth.field_011;UTF-8 после _s;_pool[51];False;_f11 → рабочий профиль. Ключ лимита объёма, _f11 и _f14
+MOTH-013;1;user_agent;NBX-Client/3.3 (training);UTF-8 после _s;_pool[54];False;_f11 → рабочий профиль. User-Agent для HTTP, _f14
+MOTH-014;1;error_code;ERR_NBX_MOTH_0013;UTF-8 после _s;_pool[57];False;_f11 → рабочий профиль. Диагностический код каталога
+MOTH-015;1;timestamp;2025-03-15T14:31:09Z;UTF-8 после _s;_pool[60];True;_f11 → рабочий профиль. Метка времени каталога
+MOTH-016;2;ipv4;198.51.100.117;UTF-8 после _s;_pool[63];False;_f11 → profiles → каталог в module-report.json
+MOTH-017;2;domain;moth-edge-016.example.net;UTF-8 после _s;_pool[66];False;_f11 → profiles → каталог в module-report.json
+MOTH-018;2;uri;/api/v3/telemetry/moth/017;UTF-8 после _s;_pool[69];False;_f11 → profiles → каталог в module-report.json
+MOTH-019;2;build_path;/opt/ci/runner-5/workspace/moth/module_018;UTF-8 после _s;_pool[72];False;_f11 → profiles → каталог в module-report.json
+MOTH-020;2;module;nbx_moth_codec_019;UTF-8 после _s;_pool[75];False;_f11 → profiles → каталог в module-report.json
+MOTH-021;2;temp_file;moth_cache_0020.dat;UTF-8 после _s;_pool[78];False;_f11 → profiles → каталог в module-report.json
+MOTH-022;2;log_line;[MOTH] Błąd konfiguracji: code=0021;UTF-8 после _s;_pool[81];True;_f11 → profiles → каталог в module-report.json
+MOTH-023;2;campaign;OP-NBX-2027-022;UTF-8 после _s;_pool[84];False;_f11 → profiles → каталог в module-report.json
+MOTH-024;2;version;3.7.10-rc3;UTF-8 после _s;_pool[87];False;_f11 → profiles → каталог в module-report.json
+MOTH-025;2;metadata;"BuildLab=MOTH; runner=ci-4; trace=0024";UTF-8 после _s;_pool[90];False;_f11 → profiles → каталог в module-report.json
+MOTH-026;2;mutex_label;Global\NBX_MOTH_025;UTF-8 после _s;_pool[93];False;_f11 → profiles → каталог в module-report.json
+MOTH-027;2;config_key;network.profile.moth.field_026;UTF-8 после _s;_pool[96];False;_f11 → profiles → каталог в module-report.json
+MOTH-028;2;user_agent;NBX-Client/3.0 (training);UTF-8 после _s;_pool[99];False;_f11 → profiles → каталог в module-report.json
+MOTH-029;2;error_code;ERR_NBX_MOTH_0028;UTF-8 после _s;_pool[102];True;_f11 → profiles → каталог в module-report.json
+MOTH-030;2;timestamp;2025-03-03T05:31:09Z;UTF-8 после _s;_pool[105];False;_f11 → profiles → каталог в module-report.json
+MOTH-031;3;ipv4;198.51.100.22;UTF-8 после _s;_pool[108];False;_f11 → profiles → каталог в module-report.json
+MOTH-032;3;domain;moth-edge-031.example.net;UTF-8 после _s;_pool[111];False;_f11 → profiles → каталог в module-report.json
+MOTH-033;3;uri;/api/v3/telemetry/moth/032;UTF-8 после _s;_pool[114];False;_f11 → profiles → каталог в module-report.json
+MOTH-034;3;build_path;/opt/ci/runner-5/workspace/moth/module_033;UTF-8 после _s;_pool[117];False;_f11 → profiles → каталог в module-report.json
+MOTH-035;3;module;nbx_moth_codec_034;UTF-8 после _s;_pool[120];False;_f11 → profiles → каталог в module-report.json
+MOTH-036;3;temp_file;moth_cache_0035.dat;UTF-8 после _s;_pool[123];True;_f11 → profiles → каталог в module-report.json
+MOTH-037;3;log_line;[MOTH] Błąd konfiguracji: code=0036;UTF-8 после _s;_pool[126];False;_f11 → profiles → каталог в module-report.json
+MOTH-038;3;campaign;OP-NBX-2027-037;UTF-8 после _s;_pool[129];False;_f11 → profiles → каталог в module-report.json
+MOTH-039;3;version;3.6.12-rc2;UTF-8 после _s;_pool[132];False;_f11 → profiles → каталог в module-report.json
+MOTH-040;3;metadata;"BuildLab=MOTH; runner=ci-4; trace=0039";UTF-8 после _s;_pool[135];False;_f11 → profiles → каталог в module-report.json
+MOTH-041;3;mutex_label;Global\NBX_MOTH_040;UTF-8 после _s;_pool[138];False;_f11 → profiles → каталог в module-report.json
+MOTH-042;3;config_key;network.profile.moth.field_041;UTF-8 после _s;_pool[141];False;_f11 → profiles → каталог в module-report.json
+MOTH-043;3;user_agent;NBX-Client/3.6 (training);UTF-8 после _s;_pool[144];True;_f11 → profiles → каталог в module-report.json
+MOTH-044;3;error_code;ERR_NBX_MOTH_0043;UTF-8 после _s;_pool[147];False;_f11 → profiles → каталог в module-report.json
+MOTH-045;3;timestamp;2025-03-18T20:31:09Z;UTF-8 после _s;_pool[150];False;_f11 → profiles → каталог в module-report.json
+MOTH-046;4;ipv4;198.51.100.127;UTF-8 после _s;_pool[153];False;_f11 → profiles → каталог в module-report.json
+MOTH-047;4;domain;moth-edge-046.example.net;UTF-8 после _s;_pool[156];False;_f11 → profiles → каталог в module-report.json
+MOTH-048;4;uri;/api/v3/telemetry/moth/047;UTF-8 после _s;_pool[159];False;_f11 → profiles → каталог в module-report.json
+MOTH-049;4;build_path;/opt/ci/runner-5/workspace/moth/module_048;UTF-8 после _s;_pool[162];False;_f11 → profiles → каталог в module-report.json
+MOTH-050;4;module;nbx_moth_codec_049;UTF-8 после _s;_pool[165];True;_f11 → profiles → каталог в module-report.json
+MOTH-051;4;temp_file;moth_cache_0050.dat;UTF-8 после _s;_pool[168];False;_f11 → profiles → каталог в module-report.json
+MOTH-052;4;log_line;[MOTH] Błąd konfiguracji: code=0051;UTF-8 после _s;_pool[171];False;_f11 → profiles → каталог в module-report.json
+MOTH-053;4;campaign;OP-NBX-2027-052;UTF-8 после _s;_pool[174];False;_f11 → profiles → каталог в module-report.json
+MOTH-054;4;version;3.5.1-rc1;UTF-8 после _s;_pool[177];False;_f11 → profiles → каталог в module-report.json
+MOTH-055;4;metadata;"BuildLab=MOTH; runner=ci-4; trace=0054";UTF-8 после _s;_pool[180];False;_f11 → profiles → каталог в module-report.json
+MOTH-056;4;mutex_label;Global\NBX_MOTH_055;UTF-8 после _s;_pool[183];False;_f11 → profiles → каталог в module-report.json
+MOTH-057;4;config_key;network.profile.moth.field_056;UTF-8 после _s;_pool[186];True;_f11 → profiles → каталог в module-report.json
+MOTH-058;4;user_agent;NBX-Client/3.3 (training);UTF-8 после _s;_pool[189];False;_f11 → profiles → каталог в module-report.json
+MOTH-059;4;error_code;ERR_NBX_MOTH_0058;UTF-8 после _s;_pool[192];False;_f11 → profiles → каталог в module-report.json
+MOTH-060;4;timestamp;2025-03-06T11:31:09Z;UTF-8 после _s;_pool[195];False;_f11 → profiles → каталог в module-report.json
+MOTH-061;5;ipv4;198.51.100.32;UTF-8 после _s;_pool[198];False;_f11 → profiles → каталог в module-report.json
+MOTH-062;5;domain;moth-edge-061.example.net;UTF-8 после _s;_pool[201];False;_f11 → profiles → каталог в module-report.json
+MOTH-063;5;uri;/api/v3/telemetry/moth/062;UTF-8 после _s;_pool[204];False;_f11 → profiles → каталог в module-report.json
+MOTH-064;5;build_path;/opt/ci/runner-5/workspace/moth/module_063;UTF-8 после _s;_pool[207];True;_f11 → profiles → каталог в module-report.json
+MOTH-065;5;module;nbx_moth_codec_064;UTF-8 после _s;_pool[210];False;_f11 → profiles → каталог в module-report.json
+MOTH-066;5;temp_file;moth_cache_0065.dat;UTF-8 после _s;_pool[213];False;_f11 → profiles → каталог в module-report.json
+MOTH-067;5;log_line;[MOTH] Błąd konfiguracji: code=0066;UTF-8 после _s;_pool[216];False;_f11 → profiles → каталог в module-report.json
+MOTH-068;5;campaign;OP-NBX-2027-067;UTF-8 после _s;_pool[219];False;_f11 → profiles → каталог в module-report.json
+MOTH-069;5;version;3.4.3-rc0;UTF-8 после _s;_pool[222];False;_f11 → profiles → каталог в module-report.json
+MOTH-070;5;metadata;"BuildLab=MOTH; runner=ci-4; trace=0069";UTF-8 после _s;_pool[225];False;_f11 → profiles → каталог в module-report.json
+MOTH-071;5;mutex_label;Global\NBX_MOTH_070;UTF-8 после _s;_pool[228];True;_f11 → profiles → каталог в module-report.json
+MOTH-072;5;config_key;network.profile.moth.field_071;UTF-8 после _s;_pool[231];False;_f11 → profiles → каталог в module-report.json
+MOTH-073;5;user_agent;NBX-Client/3.0 (training);UTF-8 после _s;_pool[234];False;_f11 → profiles → каталог в module-report.json
+MOTH-074;5;error_code;ERR_NBX_MOTH_0073;UTF-8 после _s;_pool[237];False;_f11 → profiles → каталог в module-report.json
+MOTH-075;5;timestamp;2025-03-21T02:31:09Z;UTF-8 после _s;_pool[240];False;_f11 → profiles → каталог в module-report.json
+MOTH-076;6;ipv4;198.51.100.137;UTF-8 после _s;_pool[243];False;_f11 → profiles → каталог в module-report.json
+MOTH-077;6;domain;moth-edge-076.example.net;UTF-8 после _s;_pool[246];False;_f11 → profiles → каталог в module-report.json
+MOTH-078;6;uri;/api/v3/telemetry/moth/077;UTF-8 после _s;_pool[249];True;_f11 → profiles → каталог в module-report.json
+MOTH-079;6;build_path;/opt/ci/runner-5/workspace/moth/module_078;UTF-8 после _s;_pool[252];False;_f11 → profiles → каталог в module-report.json
+MOTH-080;6;module;nbx_moth_codec_079;UTF-8 после _s;_pool[255];False;_f11 → profiles → каталог в module-report.json
+MOTH-081;6;temp_file;moth_cache_0080.dat;UTF-8 после _s;_pool[258];False;_f11 → profiles → каталог в module-report.json
+MOTH-082;6;log_line;[MOTH] Błąd konfiguracji: code=0081;UTF-8 после _s;_pool[261];False;_f11 → profiles → каталог в module-report.json
+MOTH-083;6;campaign;OP-NBX-2027-082;UTF-8 после _s;_pool[264];False;_f11 → profiles → каталог в module-report.json
+MOTH-084;6;version;3.3.5-rc3;UTF-8 после _s;_pool[267];False;_f11 → profiles → каталог в module-report.json
+MOTH-085;6;metadata;"BuildLab=MOTH; runner=ci-4; trace=0084";UTF-8 после _s;_pool[270];True;_f11 → profiles → каталог в module-report.json
+MOTH-086;6;mutex_label;Global\NBX_MOTH_085;UTF-8 после _s;_pool[273];False;_f11 → profiles → каталог в module-report.json
+MOTH-087;6;config_key;network.profile.moth.field_086;UTF-8 после _s;_pool[276];False;_f11 → profiles → каталог в module-report.json
+MOTH-088;6;user_agent;NBX-Client/3.6 (training);UTF-8 после _s;_pool[279];False;_f11 → profiles → каталог в module-report.json
+MOTH-089;6;error_code;ERR_NBX_MOTH_0088;UTF-8 после _s;_pool[282];False;_f11 → profiles → каталог в module-report.json
+MOTH-090;6;timestamp;2025-03-09T17:31:09Z;UTF-8 после _s;_pool[285];False;_f11 → profiles → каталог в module-report.json
+MOTH-091;7;ipv4;198.51.100.42;UTF-8 после _s;_pool[288];False;_f11 → profiles → каталог в module-report.json
+MOTH-092;7;domain;moth-edge-091.example.net;UTF-8 после _s;_pool[291];True;_f11 → profiles → каталог в module-report.json
+MOTH-093;7;uri;/api/v3/telemetry/moth/092;UTF-8 после _s;_pool[294];False;_f11 → profiles → каталог в module-report.json
+MOTH-094;7;build_path;/opt/ci/runner-5/workspace/moth/module_093;UTF-8 после _s;_pool[297];False;_f11 → profiles → каталог в module-report.json
+MOTH-095;7;module;nbx_moth_codec_094;UTF-8 после _s;_pool[300];False;_f11 → profiles → каталог в module-report.json
+MOTH-096;7;temp_file;moth_cache_0095.dat;UTF-8 после _s;_pool[303];False;_f11 → profiles → каталог в module-report.json
+MOTH-097;7;log_line;[MOTH] Błąd konfiguracji: code=0096;UTF-8 после _s;_pool[306];False;_f11 → profiles → каталог в module-report.json
+MOTH-098;7;campaign;OP-NBX-2027-097;UTF-8 после _s;_pool[309];False;_f11 → profiles → каталог в module-report.json
+MOTH-099;7;version;3.2.7-rc2;UTF-8 после _s;_pool[312];True;_f11 → profiles → каталог в module-report.json
+MOTH-100;7;metadata;"BuildLab=MOTH; runner=ci-4; trace=0099";UTF-8 после _s;_pool[315];False;_f11 → profiles → каталог в module-report.json
+MOTH-101;7;mutex_label;Global\NBX_MOTH_100;UTF-8 после _s;_pool[318];False;_f11 → profiles → каталог в module-report.json
+MOTH-102;7;config_key;network.profile.moth.field_101;UTF-8 после _s;_pool[321];False;_f11 → profiles → каталог в module-report.json
+MOTH-103;7;user_agent;NBX-Client/3.3 (training);UTF-8 после _s;_pool[324];False;_f11 → profiles → каталог в module-report.json
+MOTH-104;7;error_code;ERR_NBX_MOTH_0103;UTF-8 после _s;_pool[327];False;_f11 → profiles → каталог в module-report.json
+MOTH-105;7;timestamp;2025-03-24T08:31:09Z;UTF-8 после _s;_pool[330];False;_f11 → profiles → каталог в module-report.json
